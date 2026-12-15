@@ -3,22 +3,22 @@
 
 <h3 align="left">Languages</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts" />
+  <img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
 <h3 align="left">Backend & Frameworks</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,html,css" />
+  <img src="https://skillicons.dev/icons?i=spring," />
 </p>
 
-<h3 align="left">Database & Cloud</h3>
+<h3 align="left">Database</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,docker,kubernetes" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 </p>
 
 <h3 align="left">Tools & Platforms</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,jenkins,terraform" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,jenkins,docker,kubernetes" />
 </p>
 
 
