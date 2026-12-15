@@ -1,34 +1,10 @@
 
 <h2 align="center">⚡ Technologies & Tools</h2>
 
-<h3 align="left">Languages</h3>
+<h3 align="left"></h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python" />
+  <img src="https://skillicons.dev/icons?i=java,python,git,github,linux,vscode,idea,jenkins,docker,kubernetes,spring,mysql,postgres,mongodb" />
 </p>
-
-<h3 align="left">Backend & Frameworks</h3>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring," />
-</p>
-
-<h3 align="left">Database</h3>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>
-
-<h3 align="left">Tools & Platforms</h3>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,jenkins,docker,kubernetes" />
-</p>
-
-
-
-
-
-
-
-
-
 
 
 
