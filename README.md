@@ -3,7 +3,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="assets/github-banner.png.png" width="100%" />
+  <img src="assets/github-banner.png" width="100%" />
 </div>
 # Hi, I'm Roshan Bhangare 👋
 
