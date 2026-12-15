@@ -2,8 +2,9 @@
 
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Roshan Bhangare - Java Backend Developer and AI Engineer"/>
-
+<div align="center">
+  <img src="assets/github-banner.png.png" width="100%" />
+</div>
 # Hi, I'm Roshan Bhangare 👋
 
 ### Java Backend Developer | AI Engineer
