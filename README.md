@@ -5,7 +5,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="assets/github-banner.png" width="100%" />
+  <img src="assets/roshan_banner_no_photo.png" width="100%" />
 </div>
 </div>
 
